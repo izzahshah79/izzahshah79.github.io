@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="#home" onclick="showSection('home')">Home</a></li>
+            <li><a href="#about" onclick="showSection('about')">About</a></li>
+            <li><a href="#projects" onclick="showSection('projects')">Projects</a></li>
+            <li><a href="#contact" onclick="showSection('contact')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="active">
+            <h1>Hello World!</h1>
+            <p>I built this myself with a navigation menu!</p>
+            <button onclick="alert('Welcome to my website!')">Click Me</button>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h1>About Me</h1>
+            <p>I'm learning web development! This is my journey from zero to building real websites that go live on the internet.</p>
+            <p style="margin-top: 20px;">Skills I'm learning: HTML, CSS, JavaScript</p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h1>My Projects</h1>
+            <p>Project 1: This website you're looking at!</p>
+            <p style="margin-top: 15px;">Project 2: Coming soon...</p>
+            <p style="margin-top: 15px;">Project 3: Coming soon...</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h1>Contact Me</h1>
+            <p>Want to get in touch?</p>
+            <p style="margin-top: 20px;">Email: yourname@example.com</p>
+            <button onclick="alert('Thanks for reaching out!')">Send Message</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
